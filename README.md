@@ -1,0 +1,2 @@
+# MyScript
+some good ideas
